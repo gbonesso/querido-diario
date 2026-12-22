@@ -38,7 +38,7 @@ build==0.8.0
     # via pip-tools
 cachetools==5.2.0
     # via premailer
-certifi==2022.9.24
+certifi==2026.11.20
     # via
     #   requests
     #   sentry-sdk
@@ -209,7 +209,7 @@ queuelib==1.6.2
     # via scrapy
 regex==2022.3.2
     # via dateparser
-requests==2.28.1
+requests==2.33.0
     # via
     #   premailer
     #   requests-file

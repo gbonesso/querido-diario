@@ -75,6 +75,8 @@ cssutils==2.6.0
     # via premailer
 dateparser==1.1.1
     # via -r requirements.in
+defusedxml==0.7.1
+    # via scrapy
 distlib==0.3.6
     # via virtualenv
 docutils==0.16
@@ -144,7 +146,9 @@ mypy-extensions==0.4.3
 nodeenv==1.7.0
     # via pre-commit
 packaging==21.3
-    # via build
+    # via
+    #   build
+    #   scrapy
 parsel==1.6.0
     # via
     #   itemloaders
@@ -231,13 +235,13 @@ schematics==2.1.1
     # via -r requirements.in
 scrapinghub==2.4.0
     # via spidermon
-scrapy==2.6.3
+scrapy==2.17.0
     # via
     #   -r requirements.in
     #   spidermon
 sentry-sdk==1.9.10
     # via spidermon
-service-identity==21.1.0
+service-identity==24.2.0
     # via scrapy
 six==1.16.0
     # via
@@ -249,7 +253,6 @@ six==1.16.0
     #   requests-file
     #   retrying
     #   scrapinghub
-    #   service-identity
 slackclient==2.9.4
     # via spidermon
 spidermon[monitoring]==1.17.0

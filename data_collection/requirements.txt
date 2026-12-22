@@ -66,6 +66,8 @@ cssutils==2.6.0
     # via premailer
 dateparser==1.1.1
     # via -r requirements.in
+defusedxml==0.7.1
+    # via scrapy
 docutils==0.16
     # via awscli
 filelock==3.8.0
@@ -118,6 +120,8 @@ multidict==6.0.2
     # via
     #   aiohttp
     #   yarl
+packaging==26.4
+    # via scrapy
 parsel==1.6.0
     # via
     #   itemloaders
@@ -184,13 +188,13 @@ schematics==2.1.1
     # via -r requirements.in
 scrapinghub==2.4.0
     # via spidermon
-scrapy==2.6.3
+scrapy==2.17.0
     # via
     #   -r requirements.in
     #   spidermon
 sentry-sdk==1.9.10
     # via spidermon
-service-identity==21.1.0
+service-identity==24.2.0
     # via scrapy
 six==1.16.0
     # via
@@ -202,7 +206,6 @@ six==1.16.0
     #   requests-file
     #   retrying
     #   scrapinghub
-    #   service-identity
 slackclient==2.9.4
     # via spidermon
 spidermon[monitoring]==1.17.0

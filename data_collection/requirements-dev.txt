@@ -126,7 +126,7 @@ jsonpointer==2.3
     # via jsonschema
 jsonschema[format]==3.2.0
     # via spidermon
-lxml==4.9.1
+lxml==6.1.0
     # via
     #   parsel
     #   premailer

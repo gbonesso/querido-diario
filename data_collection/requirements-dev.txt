@@ -163,7 +163,7 @@ pre-commit==2.20.0
     # via -r requirements-dev.in
 premailer==3.10.0
     # via spidermon
-protego==0.2.1
+protego==0.6.2
     # via scrapy
 psycopg2-binary==2.9.4
     # via -r requirements.in
@@ -244,7 +244,6 @@ six==1.16.0
     #   automat
     #   jsonschema
     #   parsel
-    #   protego
     #   python-dateutil
     #   requests-file
     #   retrying
